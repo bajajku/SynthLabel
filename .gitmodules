@@ -1,0 +1,6 @@
+[submodule "image-gen"]
+	path = image-gen
+	url = https://github.com/bajajku/image-gen
+[submodule "decentralized-app"]
+	path = decentralized-app
+	url = https://github.com/bajajku/decentralized-app
